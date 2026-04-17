@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ORIGINPROOF Verifier</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <svg class="brand-icon" width="36" height="36" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+      <path d="M16 2L4 8v8c0 7.2 5.1 13.9 12 16 6.9-2.1 12-8.8 12-16V8L16 2z" stroke="currentColor" stroke-width="2" fill="none"/>
+      <path d="M12 16l3 3 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </svg>
+    <h1>ORIGINPROOF</h1>
+    <p class="tagline">Verify file provenance</p>
+  </header>
+
+  <div class="form-group">
+    <label>ORIGINAL FILE</label>
+    <div class="upload-zone" id="file-zone">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 16V4m0 0L8 8m4-4l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M20 16v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <span class="upload-text">Drop file or click to select</span>
+      <span class="upload-filename" hidden></span>
+      <input type="file" id="file-input" class="file-input">
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label>PROOF FILE</label>
+    <div class="upload-zone" id="proof-zone">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M9 12h6M9 16h6M7 4h10l4 4v12a2 2 0 01-2 2H7a2 2 0 01-2-2V6a2 2 0 012-2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="upload-text">Drop .oproof or click to select</span>
+      <span class="upload-filename" hidden></span>
+      <input type="file" id="proof-input" class="file-input" accept=".oproof">
+    </div>
+  </div>
+
+  <button id="verify-btn" class="btn" disabled>
+    <span class="btn-label">VERIFY</span>
+    <span class="btn-loading" hidden>VERIFYING...</span>
+  </button>
+
+  <div id="result" class="result" hidden></div>
+
+  <footer>
+    <span id="version"></span>
+  </footer>
+
+  <script src="verify.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

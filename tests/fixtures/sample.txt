@@ -1,0 +1,1 @@
+ORIGINPROOF extension test fixture — stable content for reproducible signing.

@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "ORIGINPROOF Verifier",
+  "version": "1.0.0",
+  "description": "Verify cryptographic file provenance — drop a file and its .oproof to check authenticity",
+  "minimum_chrome_version": "120",
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": []
+}

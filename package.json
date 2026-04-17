@@ -1,0 +1,22 @@
+{
+  "name": "originproof-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension for verifying ORIGINPROOF .oproof sidecar files offline",
+  "type": "module",
+  "scripts": {
+    "pretest": "node tests/generate-fixture.mjs",
+    "test": "node --test tests/verify.test.mjs tests/popup.test.mjs",
+    "pretest:e2e": "node tests/generate-fixture.mjs",
+    "test:e2e": "node --test tests/e2e/popup.e2e.mjs",
+    "prescreenshot": "node tests/generate-fixture.mjs",
+    "screenshot": "node tests/e2e/screenshot.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "jsdom": "^29.0.2",
+    "playwright": "^1.49.0"
+  }
+}
